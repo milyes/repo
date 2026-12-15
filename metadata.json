@@ -1,0 +1,6 @@
+{
+  "name": "IA22 RECO V7 — AUDIO MANUEL",
+  "description": "Console d'enregistrement audio 100% manuelle et locale : 0 auto, 1 clic = 1 action, aucun identifiant, aucun modèle, aucune localisation, aucun envoi réseau.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
